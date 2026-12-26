@@ -1,0 +1,4 @@
+case_id,application_id,actor_role,from_status,to_status,expected_result,observed_result,result
+V1,APPLICATION-0001,recruiter,open,pending,allowed,allowed,pass
+V2,APPLICATION-0001,viewer,open,pending,blocked,blocked,pass
+V3,APPLICATION-0003,recruiter,closed,open,blocked,blocked,pass
