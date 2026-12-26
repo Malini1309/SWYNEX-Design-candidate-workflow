@@ -31,6 +31,8 @@ Rules
 - submitted_date is a simulated label, Submitted Date 1 to 5, so it cannot be used for real date sorting
 
 Example
-APPLICATION-0001, status open, reviewer_role recruiter
+APPLICATION-0011, status open, reviewer_role recruiter
 Recruiter can move it open to pending. This is allowed.
 Viewer cannot move it. This is blocked.
+
+
